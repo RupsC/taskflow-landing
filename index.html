@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaskFlow — AI task automation for teams</title>
+  <meta name="description" content="TaskFlow turns requests, meetings and messages into owned tasks, sets the deadline and chases it before it slips. Built for teams that are tired of chasing work.">
+  <meta name="theme-color" content="#080B16">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TaskFlow — AI task automation for teams">
+  <meta property="og:description" content="Busywork done before it lands: requests become owned tasks, owners get context, deadlines get guarded.">
+  <meta property="og:image" content="assets/og-image.svg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" focusable="false">
+            <rect x="1" y="1" width="26" height="26" rx="8" fill="url(#brandGrad)"/>
+            <path d="M9 10.5h7.5M9 15h10M9 19.5h5.5" stroke="#0A0E1A" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M19 8.5l2.5 2.5L19 13.5" stroke="#0A0E1A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <defs>
+              <linearGradient id="brandGrad" x1="2" y1="2" x2="26" y2="26" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#3FE0A8"/><stop offset="1" stop-color="#7C5CFF"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-name">TaskFlow</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="#contact">Start free trial</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Flow Recipes 2.0 — now with deadline guardrails</p>
+          <h1 id="hero-title">Your team&rsquo;s busywork, <span class="grad">done before it lands</span>.</h1>
+          <p class="lede">
+            TaskFlow reads the requests, meetings and messages that turn into work &mdash; then creates the task,
+            picks the owner and chases the deadline, inside the tools your team already opens every morning.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#pricing">Start free 14-day trial</a>
+            <a class="btn btn-ghost" href="#features">See how flows work<span class="arrow" aria-hidden="true">&rarr;</span></a>
+          </div>
+          <ul class="hero-meta">
+            <li><span class="tick" aria-hidden="true">&#10003;</span>No credit card</li>
+            <li><span class="tick" aria-hidden="true">&#10003;</span>Live in 10 minutes</li>
+            <li><span class="tick" aria-hidden="true">&#10003;</span>Cancel anytime</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="orbit orbit-a" aria-hidden="true"></div>
+          <div class="orbit orbit-b" aria-hidden="true"></div>
+
+          <div class="app-window">
+            <div class="app-bar">
+              <span class="app-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="app-path">taskflow &rsaquo; flows &rsaquo; client-onboarding</span>
+              <span class="live-pill"><span class="pulse" aria-hidden="true"></span>Live</span>
+            </div>
+            <div class="app-body">
+              <div class="app-head">
+                <h2 class="app-title">Today&rsquo;s automated work</h2>
+                <span class="app-count">12 flows running</span>
+              </div>
+              <ul class="task-list">
+                <li class="task task-done">
+                  <span class="task-check" aria-hidden="true">&#10003;</span>
+                  <span class="task-text">
+                    <span class="task-name">Chase countersignature &mdash; Northwind MSA</span>
+                    <span class="task-meta">Assigned to Priya &middot; due Thu</span>
+                  </span>
+                  <span class="chip chip-auto">Auto</span>
+                </li>
+                <li class="task task-done">
+                  <span class="task-check" aria-hidden="true">&#10003;</span>
+                  <span class="task-text">
+                    <span class="task-name">Draft kickoff brief from call notes</span>
+                    <span class="task-meta">Assigned to Sam &middot; due today</span>
+                  </span>
+                  <span class="chip chip-draft">Drafted</span>
+                </li>
+                <li class="task">
+                  <span class="task-check task-check-idle" aria-hidden="true"></span>
+                  <span class="task-text">
+                    <span class="task-name">Book onboarding workshop &mdash; Kestrel</span>
+                    <span class="task-meta">Blocked on 2 free slots</span>
+                  </span>
+                  <span class="chip chip-warn">Escalated</span>
+                </li>
+                <li class="task task-done">
+                  <span class="task-check" aria-hidden="true">&#10003;</span>
+                  <span class="task-text">
+                    <span class="task-name">Add renewal reminder to Helio Labs</span>
+                    <span class="task-meta">Assigned to Dana &middot; in 30 days</span>
+                  </span>
+                  <span class="chip chip-auto">Auto</span>
+                </li>
+              </ul>
+              <div class="app-foot">
+                <div class="app-stat">
+                  <span class="app-stat-label">Time saved this week</span>
+                  <span class="app-stat-value">9h 40m</span>
+                </div>
+                <div class="spark" aria-hidden="true">
+                  <span class="bar bar-1"></span><span class="bar bar-2"></span><span class="bar bar-3"></span>
+                  <span class="bar bar-4"></span><span class="bar bar-5"></span><span class="bar bar-6"></span>
+                  <span class="bar bar-7"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-card float-a" aria-hidden="true">
+            <span class="float-icon">&#9889;</span>
+            <span><strong>Request &rarr; task</strong><small>4 seconds, no human</small></span>
+          </div>
+          <div class="float-card float-b" aria-hidden="true">
+            <span class="float-icon float-icon-mint">&#9201;</span>
+            <span><strong>&minus;9.4h</strong><small>per person, per week</small></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="shell logo-strip">
+        <p class="logo-strip-label">Running work for teams at</p>
+        <ul class="logo-row">
+          <li>Northwind</li>
+          <li>Helio Labs</li>
+          <li>Kestrel</li>
+          <li>Orbital Pay</li>
+          <li>Lumen Health</li>
+          <li>Fathom</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="shell">
+        <div class="section-head">
+          <p class="eyebrow">What TaskFlow does</p>
+          <h2 id="features-title">Six ways work stops stalling</h2>
+          <p class="section-lede">
+            Every flow runs the same loop: catch the request, decide the owner, set the deadline,
+            escalate before it slips. You approve the rules once and it keeps going.
+          </p>
+        </div>
+
+        <ul class="feature-grid">
+          <li class="card feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M3 7h18M3 12h12M3 17h7"/><circle cx="19" cy="16" r="3"/>
+              </svg>
+            </span>
+            <h3>Inbox triage that ends the queue</h3>
+            <p>New requests become owned tasks with a priority and a due date in seconds &mdash; so nothing waits for someone to notice it.</p>
+          </li>
+
+          <li class="card feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M4 7h9a3 3 0 0 1 3 3v1"/><path d="M13 4l3 3-3 3"/><path d="M20 17h-9a3 3 0 0 1-3-3v-1"/><path d="M11 20l-3-3 3-3"/>
+              </svg>
+            </span>
+            <h3>Handoffs that keep the context</h3>
+            <p>Reassign a task and the brief, links and decisions go with it, so the new owner starts work instead of a catch-up call.</p>
+          </li>
+
+          <li class="card feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <rect x="9" y="3" width="6" height="10" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/>
+              </svg>
+            </span>
+            <h3>Meetings that leave tasks behind</h3>
+            <p>Commitments made on a call arrive as tasks with an owner and a date, instead of dying in notes nobody reopens.</p>
+          </li>
+
+          <li class="card feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M12 21a9 9 0 1 0-9-9"/><path d="M12 7v5l3 2"/><path d="M3 12H1.5"/>
+              </svg>
+            </span>
+            <h3>Deadline guardrails, not reminders</h3>
+            <p>A stalled task nudges its owner 48 hours out, then the team lead, and re-plans the date before the customer feels it.</p>
+          </li>
+
+          <li class="card feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><path d="M14 17.5h7M17.5 14v7"/>
+              </svg>
+            </span>
+            <h3>Recipes you can launch in a click</h3>
+            <p>Onboarding, renewals, hiring and incident follow-up ship as 40+ editable recipes, so day one already has working flows.</p>
+          </li>
+
+          <li class="card feature">
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <path d="M4 19V5"/><path d="M4 19h16"/><rect x="7" y="12" width="3" height="5" rx="1"/><rect x="12.5" y="8" width="3" height="9" rx="1"/><rect x="18" y="4" width="3" height="13" rx="1"/>
+              </svg>
+            </span>
+            <h3>Proof of the hours you got back</h3>
+            <p>A Monday report shows what ran untouched, what still needed a human, and the hours each flow returned to the team.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="pricing-glow" aria-hidden="true"></div>
+      <div class="shell">
+        <div class="section-head">
+          <p class="eyebrow">Pricing</p>
+          <h2 id="pricing-title">Priced per seat. Automation included.</h2>
+          <p class="section-lede">
+            Every plan starts with a 14-day trial and no card. Switch to annual billing whenever you like and keep the discount.
+          </p>
+        </div>
+
+        <div class="billing">
+          <div class="billing-toggle" role="group" aria-label="Billing period">
+            <button type="button" class="billing-option is-active" data-billing="monthly" aria-pressed="true">Monthly</button>
+            <button type="button" class="billing-option" data-billing="annual" aria-pressed="false">Annual<span class="save-badge">save 20%</span></button>
+          </div>
+          <p class="billing-note" id="billing-note">Billed monthly, cancel any time.</p>
+          <p class="visually-hidden" id="billing-status" role="status" aria-live="polite"></p>
+        </div>
+
+        <ul class="price-grid">
+          <li class="card price-card">
+            <h3 class="price-name">Starter</h3>
+            <p class="price-for">For a small team putting its first flows live.</p>
+            <p class="price-line">
+              <span class="price-amount" data-monthly="19" data-annual="15">$19</span>
+              <span class="price-period">/ seat / month</span>
+            </p>
+            <p class="price-billed" data-billed-monthly="Billed monthly" data-billed-annual="Billed $180 once a year">Billed monthly</p>
+            <a class="btn btn-outline" href="#contact">Start free trial</a>
+            <ul class="price-features">
+              <li>Up to 5 active flows</li>
+              <li>3 connected tools</li>
+              <li>1,000 automated actions / month</li>
+              <li>Inbox triage</li>
+              <li>Email support, next business day</li>
+            </ul>
+          </li>
+
+          <li class="card price-card is-featured">
+            <p class="price-badge">Most popular</p>
+            <h3 class="price-name">Team</h3>
+            <p class="price-for">For teams that run their week through TaskFlow.</p>
+            <p class="price-line">
+              <span class="price-amount" data-monthly="49" data-annual="39">$49</span>
+              <span class="price-period">/ seat / month</span>
+            </p>
+            <p class="price-billed" data-billed-monthly="Billed monthly" data-billed-annual="Billed $468 once a year">Billed monthly</p>
+            <a class="btn btn-primary" href="#contact">Start free trial</a>
+            <ul class="price-features">
+              <li>Unlimited active flows</li>
+              <li>15 connected tools</li>
+              <li>25,000 automated actions / month</li>
+              <li>Meeting-to-task capture</li>
+              <li>Deadline guardrails &amp; escalations</li>
+              <li>Shared recipe library</li>
+            </ul>
+          </li>
+
+          <li class="card price-card">
+            <h3 class="price-name">Business</h3>
+            <p class="price-for">For departments that need control and an audit trail.</p>
+            <p class="price-line">
+              <span class="price-amount" data-monthly="99" data-annual="79">$99</span>
+              <span class="price-period">/ seat / month</span>
+            </p>
+            <p class="price-billed" data-billed-monthly="Billed monthly" data-billed-annual="Billed $948 once a year">Billed monthly</p>
+            <a class="btn btn-outline" href="#contact">Talk to sales</a>
+            <ul class="price-features">
+              <li>Everything in Team</li>
+              <li>Unlimited connected tools</li>
+              <li>250,000 automated actions / month</li>
+              <li>SSO &amp; SCIM provisioning</li>
+              <li>Audit log &amp; retention controls</li>
+              <li>Priority support, 2-hour response</li>
+            </ul>
+          </li>
+        </ul>
+        <p class="price-footnote">Prices in USD, per seat. Annual plans are charged once a year. This page is a demo build, so the plans and figures are illustrative.</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Tell us what your team keeps re-doing.</h2>
+          <p class="section-lede">
+            Send a note and we&rsquo;ll map the first three flows for you &mdash; usually within one working day,
+            Monday to Friday, 09:00&ndash;18:00 IST.
+          </p>
+          <ol class="steps">
+            <li><span class="step-num" aria-hidden="true">1</span><span><strong>20-minute call.</strong> We listen to where the week goes.</span></li>
+            <li><span class="step-num" aria-hidden="true">2</span><span><strong>A flow map.</strong> Three automations, drawn against your tools.</span></li>
+            <li><span class="step-num" aria-hidden="true">3</span><span><strong>Your trial workspace.</strong> Live before the call ends.</span></li>
+          </ol>
+        </div>
+
+        <div class="card form-card">
+          <form id="contact-form" novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-error" placeholder="Priya Raman">
+                <p class="field-error" id="name-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="email">Work email</label>
+                <input id="email" name="email" type="email" autocomplete="email" inputmode="email" aria-describedby="email-error" placeholder="priya@northwind.com">
+                <p class="field-error" id="email-error" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input id="subject" name="subject" type="text" aria-describedby="subject-error" placeholder="Onboarding a 12-person support team">
+              <p class="field-error" id="subject-error" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" aria-describedby="message-error message-hint" placeholder="What keeps slipping through the cracks?"></textarea>
+              <p class="field-hint" id="message-hint">A couple of sentences is plenty (20 characters minimum).</p>
+              <p class="field-error" id="message-error" aria-live="polite"></p>
+            </div>
+
+            <button class="btn btn-primary btn-block" type="submit">Send message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <p class="form-fineprint">Demo build: this form checks your details in the browser and doesn&rsquo;t send anywhere.</p>
+          </form>
+
+          <div class="form-success" id="form-success" role="status" aria-live="polite" tabindex="-1" hidden>
+            <span class="success-mark" aria-hidden="true">&#10003;</span>
+            <h3>Message ready to send.</h3>
+            <p class="success-body">Thanks <strong id="success-name">there</strong> &mdash; your details passed every check. In a live build this note would land in the TaskFlow inbox and we&rsquo;d reply within one working day.</p>
+            <button class="btn btn-ghost" type="button" id="send-another">Write another message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand brand-sm" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="22" height="22" focusable="false">
+            <rect x="1" y="1" width="26" height="26" rx="8" fill="url(#brandGradFoot)"/>
+            <path d="M9 10.5h7.5M9 15h10M9 19.5h5.5" stroke="#0A0E1A" stroke-width="2.4" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="brandGradFoot" x1="2" y1="2" x2="26" y2="26" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#3FE0A8"/><stop offset="1" stop-color="#7C5CFF"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-name">TaskFlow</span>
+      </a>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="footer-note">TaskFlow is a fictional product built as a portfolio demo. &copy; 2026.</p>
+    </div>
+  </footer>
+
+  <script src="validation.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
