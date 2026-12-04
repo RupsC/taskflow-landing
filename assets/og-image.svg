@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="TaskFlow — AI task automation for teams">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070F"/>
+      <stop offset="0.6" stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#131A32"/>
+    </linearGradient>
+    <radialGradient id="glowV" cx="0.78" cy="0.14" r="0.62">
+      <stop offset="0" stop-color="#7C5CFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowM" cx="0.08" cy="0.9" r="0.55">
+      <stop offset="0" stop-color="#3FE0A8" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#3FE0A8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3FE0A8"/>
+      <stop offset="1" stop-color="#7C5CFF"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C9BAFF"/>
+      <stop offset="0.55" stop-color="#7C5CFF"/>
+      <stop offset="1" stop-color="#3FE0A8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glowV)"/>
+  <rect width="1200" height="630" fill="url(#glowM)"/>
+
+  <g opacity="0.5" stroke="#96A8D6" stroke-opacity="0.16">
+    <path d="M0 90h1200M0 180h1200M0 270h1200M0 360h1200M0 450h1200M0 540h1200"/>
+    <path d="M90 0v630M180 0v630M270 0v630M1080 0v630M990 0v630M900 0v630"/>
+  </g>
+
+  <g transform="translate(88 96)">
+    <rect width="52" height="52" rx="15" fill="url(#mark)"/>
+    <path d="M13 19h13M13 26h17M13 33h10" stroke="#08120E" stroke-width="3.4" stroke-linecap="round"/>
+    <text x="72" y="37" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="30" font-weight="700" fill="#EDF1FB" letter-spacing="-0.5">TaskFlow</text>
+  </g>
+
+  <text x="88" y="290" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="68" font-weight="700" fill="#EDF1FB" letter-spacing="-2.4">Your team's busywork,</text>
+  <text x="88" y="366" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="68" font-weight="700" fill="url(#textGrad)" letter-spacing="-2.4">done before it lands.</text>
+  <text x="88" y="432" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="24" fill="#A4AEC9" letter-spacing="0">AI task automation for teams — requests become owned tasks,</text>
+  <text x="88" y="468" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="24" fill="#A4AEC9" letter-spacing="0">owners get context, deadlines get guarded.</text>
+
+  <g transform="translate(88 520)">
+    <rect width="230" height="52" rx="26" fill="url(#mark)"/>
+    <text x="115" y="33" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="19" font-weight="650" fill="#07120D">Start a 14-day trial</text>
+  </g>
+  <text x="346" y="553" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="18" fill="#8B97B5">No credit card · Live in 10 minutes</text>
+
+  <g transform="translate(880 150)" opacity="0.95">
+    <rect width="236" height="330" rx="22" fill="#0F1526" stroke="#96A8D6" stroke-opacity="0.28"/>
+    <rect x="20" y="22" width="196" height="46" rx="12" fill="#151D33" stroke="#96A8D6" stroke-opacity="0.2"/>
+    <text x="34" y="50" font-family="system-ui, sans-serif" font-size="14" fill="#A4AEC9">Inbox triage</text>
+    <rect x="20" y="84" width="196" height="46" rx="12" fill="#151D33" stroke="#3FE0A8" stroke-opacity="0.45"/>
+    <text x="34" y="112" font-family="system-ui, sans-serif" font-size="14" fill="#6EF0C2">Owner assigned</text>
+    <rect x="20" y="146" width="196" height="46" rx="12" fill="#151D33" stroke="#96A8D6" stroke-opacity="0.2"/>
+    <text x="34" y="174" font-family="system-ui, sans-serif" font-size="14" fill="#A4AEC9">Due date set</text>
+    <rect x="20" y="208" width="196" height="46" rx="12" fill="#151D33" stroke="#96A8D6" stroke-opacity="0.2"/>
+    <text x="34" y="236" font-family="system-ui, sans-serif" font-size="14" fill="#A4AEC9">Brief attached</text>
+    <rect x="20" y="270" width="196" height="40" rx="12" fill="#7C5CFF" fill-opacity="0.18" stroke="#7C5CFF" stroke-opacity="0.6"/>
+    <text x="34" y="296" font-family="system-ui, sans-serif" font-size="14" fill="#C9BAFF">Escalated 48h early</text>
+  </g>
+</svg>
